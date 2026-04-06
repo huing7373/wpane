@@ -1,6 +1,10 @@
+[English](README.md) | [中文](README_CN.md)
+
 # wpane
 
 Cross-platform pane management and cross-pane communication for AI agents, powered by [WezTerm](https://wezfurlong.org/wezterm/).
+
+> **This project is 100% developed by Claude.** From architecture design to every line of code, all built by Claude Code. You can fork this repo and let your own Claude continue developing on top of it, or simply give Claude the [SKILL.md](SKILL.md) and let it rebuild the whole thing from scratch to fit your needs.
 
 - **For you** — split, focus, close, and label panes from the command line
 - **For agents** — `wpane` lets any agent read, type, and send keys to any pane
