@@ -62,7 +62,7 @@ Communication:
 
 Management:
   list                        List all panes
-  split  [--horizontal]       Split current pane
+  split  [--horizontal] [--name <label>]  Split current pane
   focus  <target>             Focus a pane
   close  <target>             Close a pane
   layout <tiled|horizontal|vertical>  Rearrange panes

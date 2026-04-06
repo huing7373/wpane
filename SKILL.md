@@ -13,7 +13,7 @@ Cross-platform pane control and cross-pane agent communication for Wezterm. Use 
 | `wpane name <target> <label>` | Label a pane | `wpane name 3 codex` |
 | `wpane find <label>` | Look up pane ID by label | `wpane find codex` |
 | `wpane id` | Print this pane's ID | `wpane id` |
-| `wpane split [--horizontal]` | Split pane, print new pane ID | `wpane split` |
+| `wpane split [--horizontal] [--name <label>]` | Split pane, optionally name it, print new pane ID | `wpane split --name worker` |
 | `wpane focus <target>` | Focus a pane | `wpane focus codex` |
 | `wpane close <target>` | Close a pane | `wpane close 3` |
 | `wpane doctor` | Check environment (wezterm installed, running, etc.) | `wpane doctor` |

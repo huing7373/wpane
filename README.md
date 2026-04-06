@@ -72,7 +72,7 @@ wpane keys worker Enter
 | Command | Description |
 |---|---|
 | `wpane list` | List all panes with ID, label, size, title, cwd |
-| `wpane split [--horizontal]` | Split current pane, print new pane ID |
+| `wpane split [--horizontal] [--name <label>]` | Split current pane, optionally name it, print new pane ID |
 | `wpane focus <target>` | Focus a pane |
 | `wpane close <target>` | Close a pane |
 

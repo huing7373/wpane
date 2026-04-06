@@ -9,9 +9,18 @@ import (
 
 func cmdSplit(args []string) {
 	splitArgs := []string{"split-pane"}
-	for _, a := range args {
-		if a == "--horizontal" {
+	var label string
+	for i := 0; i < len(args); i++ {
+		switch args[i] {
+		case "--horizontal":
 			splitArgs = append(splitArgs, "--horizontal")
+		case "--name":
+			if i+1 >= len(args) {
+				fmt.Fprintln(os.Stderr, "error: --name requires a value")
+				os.Exit(1)
+			}
+			i++
+			label = args[i]
 		}
 	}
 
@@ -21,5 +30,14 @@ func cmdSplit(args []string) {
 		os.Exit(1)
 	}
 
-	fmt.Println(strings.TrimSpace(output))
+	paneID := strings.TrimSpace(output)
+
+	if label != "" {
+		if err := internal.SetLabel(paneID, label); err != nil {
+			fmt.Fprintf(os.Stderr, "error setting label: %v\n", err)
+			os.Exit(1)
+		}
+	}
+
+	fmt.Println(paneID)
 }

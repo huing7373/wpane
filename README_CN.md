@@ -72,7 +72,7 @@ wpane keys worker Enter
 | 命令 | 说明 |
 |---|---|
 | `wpane list` | 列出所有窗格（ID、标签、大小、标题、工作目录） |
-| `wpane split [--horizontal]` | 拆分当前窗格，输出新窗格 ID |
+| `wpane split [--horizontal] [--name <label>]` | 拆分当前窗格，可选命名，输出新窗格 ID |
 | `wpane focus <target>` | 聚焦窗格 |
 | `wpane close <target>` | 关闭窗格 |
 
